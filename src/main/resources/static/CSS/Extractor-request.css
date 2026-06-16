@@ -1,0 +1,52 @@
+@charset "UTF-8";
+
+body {
+	min-height:100vh;
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	background: linear-gradient(to bottom, #ffffff, #2de5e7);
+	background-repeat:no-repeat;
+	background-size:cover;
+}
+
+input[type="file"] {
+	display: none;
+}
+
+label {
+	height: 200px;
+	width: 400px;
+	border-radius: 6px;
+	border: 2px dashed blue;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	cursor: pointer;
+	background-color: rgb(141, 241, 171);
+}
+
+label:hover {
+	color: orange;
+	border: 2px dashed green;
+}
+
+div {
+	height: 10vh;
+	margin: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+}
+#submit-div{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+#submit-button {
+	padding:0;
+	width:100%;
+	background-color:aqua;
+	border-color:aqua;
+}
